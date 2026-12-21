@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Microbes Matter</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #263c49;
+  background: #f3f8f7;
+  line-height: 1.7;
+}
+header {
+  background: white;
+  padding: 15px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+.logo {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+}
+.logo img { height: 90px; width: auto; }
+.logo span {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #444;
+  margin-top: 4px;
+}
+nav { display: flex; flex-wrap: wrap; gap: 25px; }
+nav a {
+  color: #173b50;
+  text-decoration: none;
+  font-weight: 600;
+}
+nav a:hover { color: #168b83; }
+.banner {
+  background: linear-gradient(135deg, #173b50, #168b83);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+.banner h1 { margin: 0 0 10px; font-size: 38px; }
+.banner p { margin: 0; font-size: 17px; }
+.contact-section {
+  max-width: 850px;
+  margin: 65px auto;
+  padding: 0 25px;
+  text-align: center;
+}
+.contact-card {
+  background: white;
+  padding: 45px 35px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+.contact-card h2 {
+  color: #173b50;
+  font-size: 27px;
+  margin-top: 0;
+}
+.contact-card p { font-size: 17px; margin-bottom: 25px; }
+.email-link {
+  display: inline-block;
+  background: #168b83;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: 600;
+}
+.email-link:hover { background: #116e68; }
+footer {
+  background: #173b50;
+  color: white;
+  text-align: center;
+  padding: 28px 20px;
+  margin-top: 60px;
+}
+footer p { margin: 5px 0; }
+@media (max-width: 750px) {
+  header { justify-content: center; }
+  nav { justify-content: center; gap: 16px; }
+  .banner h1 { font-size: 30px; }
+  .contact-card { padding: 30px 20px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">
+    <img src="40_1783464577.PNG" alt="Microbes Matter">
+    <span>Small Organisms, Big Solutions</span>
+  </a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="explore.html">Explore</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="banner">
+  <h1>Let's Explore Together</h1>
+  <p>Have a question, an idea, or a story to share? We'd love to hear from you!</p>
+</section>
+
+<main class="contact-section">
+  <div class="contact-card">
+    <h2>Get in Touch</h2>
+    <p>
+      Whether you are a student, educator, researcher, or simply
+      curious about the microbial world, you are welcome to reach out.
+    </p>
+    <p>
+      Have an interesting idea, a fascinating microbial story,
+      or an opportunity to collaborate? Let's connect and explore
+      the incredible world of microorganisms together!
+    </p>
+    <a class="email-link" href="mailto:collaboration@microbesmatter.org">
+      Email Microbes Matter
+    </a>
+  </div>
+</main>
+
+<footer>
+  <p><strong>MicrobesMatter</strong></p>
+  <p>Tiny Microbes Tackle Big Challenges</p>
+  <p>© 2026 Microbes Matter</p>
+</footer>
+</body>
+</html>
