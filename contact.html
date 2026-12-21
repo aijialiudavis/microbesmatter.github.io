@@ -1,209 +1,169 @@
 
-
-\<!DOCTYPE html>
-
-\<html lang="en">
-\<head>
-\<meta charset="UTF-8">
-\<meta name="viewport" content="width=device-width, initial-scale=1.0">
-\<title>Contact | Microbes Matter\</title>
-
-\<style>
-\* {
-&#x20; box-sizing: border-box;
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Microbes Matter</title>
+<style>
+* { box-sizing: border-box; }
 
 body {
-&#x20; margin: 0;
-&#x20; font-family: Arial, Helvetica, sans-serif;
-&#x20; color: #263c49;
-&#x20; background: #f3f8f7;
-&#x20; line-height: 1.7;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #263c49;
+  background: #f3f8f7;
+  line-height: 1.7;
 }
 
 header {
-&#x20; background: white;
-&#x20; padding: 15px 6%;
-&#x20; display: flex;
-&#x20; justify-content: space-between;
-&#x20; align-items: center;
-&#x20; flex-wrap: wrap;
-&#x20; gap: 15px;
-&#x20; box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  background: white;
+  padding: 15px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
 }
 
 .logo {
-&#x20; display: inline-flex;
-&#x20; flex-direction: column;
-&#x20; align-items: center;
-&#x20; text-decoration: none;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
 }
 
-.logo img {
-&#x20; height: 90px;
-&#x20; width: auto;
-}
+.logo img { height: 90px; width: auto; }
 
 .logo span {
-&#x20; font-size: 14px;
-&#x20; font-weight: 600;
-&#x20; letter-spacing: 1px;
-&#x20; color: #444;
-&#x20; margin-top: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #444;
+  margin-top: 4px;
 }
 
-nav {
-&#x20; display: flex;
-&#x20; flex-wrap: wrap;
-&#x20; gap: 25px;
-}
+nav { display: flex; flex-wrap: wrap; gap: 25px; }
 
 nav a {
-&#x20; color: #173b50;
-&#x20; text-decoration: none;
-&#x20; font-weight: 600;
+  color: #173b50;
+  text-decoration: none;
+  font-weight: 600;
 }
 
-nav a\:hover {
-&#x20; color: #168b83;
-}
+nav a:hover { color: #168b83; }
 
 .banner {
-&#x20; background: linear-gradient(135deg, #173b50, #168b83);
-&#x20; color: white;
-&#x20; text-align: center;
-&#x20; padding: 60px 20px;
+  background: linear-gradient(135deg, #173b50, #168b83);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
 }
 
-.banner h1 {
-&#x20; margin: 0 0 10px;
-&#x20; font-size: 38px;
-}
-
-.banner p {
-&#x20; margin: 0;
-&#x20; font-size: 17px;
-}
+.banner h1 { margin: 0 0 10px; font-size: 38px; }
+.banner p { margin: 0; font-size: 17px; }
 
 .contact-section {
-&#x20; max-width: 850px;
-&#x20; margin: 65px auto;
-&#x20; padding: 0 25px;
-&#x20; text-align: center;
+  max-width: 850px;
+  margin: 65px auto;
+  padding: 0 25px;
+  text-align: center;
 }
 
 .contact-card {
-&#x20; background: white;
-&#x20; padding: 45px 35px;
-&#x20; border-radius: 16px;
-&#x20; box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  background: white;
+  padding: 45px 35px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
 }
 
 .contact-card h2 {
-&#x20; color: #173b50;
-&#x20; font-size: 27px;
-&#x20; margin-top: 0;
+  color: #173b50;
+  font-size: 27px;
+  margin-top: 0;
 }
 
-.contact-card p {
-&#x20; font-size: 17px;
-&#x20; margin-bottom: 25px;
-}
+.contact-card p { font-size: 17px; margin-bottom: 25px; }
 
 .email-link {
-&#x20; display: inline-block;
-&#x20; background: #168b83;
-&#x20; color: white;
-&#x20; padding: 13px 25px;
-&#x20; border-radius: 7px;
-&#x20; text-decoration: none;
-&#x20; font-weight: 600;
-&#x20; transition: background 0.2s;
+  display: inline-block;
+  background: #168b83;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: 600;
 }
 
-.email-link\:hover {
-&#x20; background: #116e68;
-}
+.email-link:hover { background: #116e68; }
 
 footer {
-&#x20; background: #173b50;
-&#x20; color: white;
-&#x20; text-align: center;
-&#x20; padding: 28px 20px;
-&#x20; margin-top: 60px;
+  background: #173b50;
+  color: white;
+  text-align: center;
+  padding: 28px 20px;
+  margin-top: 60px;
 }
 
-footer p {
-&#x20; margin: 5px 0;
-}
+footer p { margin: 5px 0; }
 
 @media (max-width: 750px) {
-&#x20; header {
-&#x20;   justify-content: center;
-&#x20; }
-
-&#x20; nav {
-&#x20;   justify-content: center;
-&#x20;   gap: 16px;
-&#x20; }
-
-&#x20; .banner h1 {
-&#x20;   font-size: 30px;
-&#x20; }
-
-&#x20; .contact-card {
-&#x20;   padding: 30px 20px;
-&#x20; }
+  header { justify-content: center; }
+  nav { justify-content: center; gap: 16px; }
+  .banner h1 { font-size: 30px; }
+  .contact-card { padding: 30px 20px; }
 }
-\</style>
+</style>
+</head>
 
-\</head>
+<body>
 
-\<body>
+<header>
+  <a class="logo" href="index.html">
+    <img src="40_1783464577.PNG" alt="Microbes Matter">
+    <span>Small Organisms, Big Solutions</span>
+  </a>
 
-\<header>
-&#x20; \<a class="logo" href="index.html">
-&#x20;   \<img src="40_1783464577.PNG" alt="Microbes Matter">
-&#x20;   \<span>Small Organisms, Big Solutions\</span>
-&#x20; \</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="explore.html">Explore</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
 
-&#x20; \<nav>
-&#x20;   \<a href="index.html">Home\</a>
-&#x20;   \<a href="explore.html">Explore\</a>
-&#x20;   \<a href="about.html">About\</a>
-&#x20;   \<a href="contact.html">Contact\</a>
-&#x20; \</nav>
-\</header>
+<section class="banner">
+  <h1>Let's Explore Together</h1>
+  <p>Have a question, an idea, or a story to share? We'd love to hear from you!</p>
+</section>
 
-\<section class="banner">
-&#x20; \<h1>Let's Explore Together\</h1>
-&#x20; \<p>Have a question, an idea, or a story to share? We'd love to hear from you!\</p>
-\</section>
+<main class="contact-section">
+  <div class="contact-card">
+    <h2>Get in Touch</h2>
 
-\<main class="contact-section">
-&#x20; \<div class="contact-card">
-&#x20;   \<h2>Get in Touch\</h2>
+    <p>
+      Whether you are a student, educator, researcher, or simply
+      curious about the microbial world, you are welcome to reach out.
+    </p>
 
-```
-<p>
-  Whether you are a student, educator, researcher, or simply
-  curious about the microbial world, you are welcome to reach out.
-</p>
+    <p>
+      Have an interesting idea, a fascinating microbial story,
+      or an opportunity to collaborate? Let's connect and explore
+      the incredible world of microorganisms together!
+    </p>
 
-<p>
-  Have an interesting idea, a fascinating microbial story,
-  or an opportunity to collaborate? Let's connect and explore
-  the incredible world of microorganisms together!
-</p>
+    <a class="email-link" href="mailto:collaboration@microbesmatter.org">
+      Email Microbes Matter
+    </a>
+  </div>
+</main>
 
-<a class="email-link"
-   href="mailto:collaboration@microbesmatter.org">
-   Email Microbes Matter
-</a>
-```
+<footer>
+  <p><strong>MicrobesMatter</strong></p>
+  <p>Tiny Microbes Tackle Big Challenges</p>
+  <p>© 2026 Microbes Matter</p>
+</footer>
 
-&#x20; \</div> \</main>
-
-\<footer>   \<p>\<strong>MicrobesMatter\</strong>\</p>   \<p>Tiny Microbes Tackle Big Challenges\</p>   \<p>© 2026 Microbes Matter\</p> \</footer>
-
-\</body> \</html>
+</body>
+</html>
